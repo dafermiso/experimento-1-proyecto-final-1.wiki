@@ -1,6 +1,8 @@
-## 1. Título del experimento: "Validación Simplificada de la Seguridad y Confidencialidad en la Gestión de Datos de Incidentes"
+## 1. Título del experimento:
+"Validación Simplificada de la Seguridad y Confidencialidad en la Gestión de Datos de Incidentes"
 
-## 2. Propósito del experimento: El propósito del experimento es validar la implementación básica de tácticas de seguridad y confidencialidad en la gestión de datos de incidentes dentro del backend de la aplicación ABCall. Se busca asegurar que los datos sensibles se manejan de manera segura sin comprometer la integridad del sistema, utilizando una arquitectura de microservicios.
+## 2. Propósito del experimento: 
+El propósito del experimento es validar la implementación básica de tácticas de seguridad y confidencialidad en la gestión de datos de incidentes dentro del backend de la aplicación ABCall. Se busca asegurar que los datos sensibles se manejan de manera segura sin comprometer la integridad del sistema, utilizando una arquitectura de microservicios.
 
 ## 3. Resultados esperados:
 * Verificación de que los datos de incidentes están protegidos y solo accesibles por los microservicios autorizados.

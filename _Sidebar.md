@@ -2,4 +2,4 @@
 * [[Enunciado del proyecto|Home]]
 ---
 
-* [[Implementación | Implementación]]
+* [[Implementación | Implemetación]]
